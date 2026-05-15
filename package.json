@@ -47,7 +47,7 @@
 		"prettier": "^3.5.3",
 		"prettier-plugin-svelte": "^3.4.0",
 		"publint": "^0.3.12",
-		"svelte": "5.34.1",
+		"svelte": "5.55.7",
 		"svelte-check": "^4.2.1",
 		"svelte-feather-icons": "^4.2.0",
 		"svelte-render-scan": "^1.1.0",
